@@ -15,12 +15,13 @@ Review** dataset.
     │   ├── summary.csv
     │   └── analysis/
     ├── src/
-    │   ├── preprocess.py
-    │   ├── models.py
-    │   ├── train.py
+    │   ├── analyze_results.py
     │   ├── evaluate.py
+    │   ├── models.py
+    │   ├── preprocess.py
     │   ├── run_experiments.py
-    │   └── analyze_results.py
+    │   └── train.py
+    |   └── utils.py
    
     └── README.md
 
@@ -62,4 +63,4 @@ Place IMDb dataset under:
 
 ##  Report
 
-See `HW3_Experimental_Report.docx` for full analysis and plots.
+See `Report.pdf` for full analysis and plots.
